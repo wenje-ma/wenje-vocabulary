@@ -23,7 +23,12 @@ for cid in cids:
     for ch in "<>":
         if ch in txt:
             bad.append((n.id, ch, txt[max(0, txt.find(ch) - 20):txt.find(ch) + 20]))
-rows.sort()
+def chap(tags):
+    m = re.search(r"dgeo::(\d+)", tags)
+    return int(m.group(1)) if m else 99
+
+
+rows.sort(key=lambda r: (chap(r[3]), -r[1], r[0]))  # 章序; 章内已复习在前, 新卡按队列位置
 with open(r"D:\Documents\wenje-anki\dgeo\cards.tsv", "w", encoding="utf-8", newline="\n") as fh:
     for due, t, q, tags, f, b in rows:
         fh.write("\t".join([tags, str(t) + "/" + str(q), f.replace("\n", " "), b.replace("\n", " ")]) + "\n")
