@@ -43,7 +43,7 @@ faq::kp1.4	例 1.4.11（$L^{\infty}$ 不可分）给出了什么?	$L^\infty[a,b]
 faq::kp1.4	例 1.4.13（$L^{p}(E)$ 是 Banach 空间）给出了什么?	设 $E$ 是 $\mathbb{R}^n$ 的 Lebesgue 可测集, 则 $L^p(E)$ ($1\le{}p&lt;\infty$) 是 Banach 空间; 特别地, $L^2(E)$ 是 Hilbert 空间.
 faq::kp1.5	什么是 不动点（定义 1.5.1）?	设 $X$ 为集合, $\phi:X\to{}X$. 若 $x^*\in{}X$ 使 $\phi(x^*)=x^*$, 则称 $x^*$ 是 $\phi$ 的不动点.
 faq::kp1.5	定理 1.5.1（Banach 不动点定理）怎么陈述?	设 $X$ 是完备的度量空间, $T:X\to{}X$ 是压缩映射, 则 $T$ 在 $X$ 中存在唯一的不动点 $x$; 且对任意的 $x_0\in{}X$, 迭代序列 $x_n=T^{n}x_0$ 收敛于 $x$, 误差估计 $d(x_n,x)\le\frac{\theta^{n}}{1-\theta}d(x_0,Tx_0)$.
-faq::kp1.5	注 1.5.1（迭代法的误差估计）补充了什么?	在**定理 1.5.1 (Banach 不动点定理)** 的证明中, 令误差不等式两端取极限可得 $d(x^*,x_n)\le\frac{\alpha^n}{1-\alpha}d(x_1,x_0)$.
+faq::kp1.5	注 1.5.1（迭代法的误差估计）补充了什么?	在定理 1.5.1 (Banach 不动点定理) 的证明中, 令误差不等式两端取极限可得 $d(x^*,x_n)\le\frac{\alpha^n}{1-\alpha}d(x_1,x_0)$.
 faq::kp1.5	什么是 压缩映射（定义 1.5.2）?	设 $(X,d)$ 是度量空间, $\phi:X\to{}X$. 若存在 $0\le\alpha&lt;1$, 使对一切 $x,y\in{}X$ 有 $d(\phi(x),\phi(y))\le\alpha{}d(x,y)$, 则称 $\phi$ 是 $X$ 上的压缩映射, $\alpha$ 称为压缩系数.
 faq::kp1.5	定理 1.5.2（$\phi^{n}$ 压缩蕴含唯一不动点）怎么陈述?	设完备度量空间 $X$ 上的映射 $\phi$ 存在自然数 $n$, 使 $\phi^n$ 是压缩映射, 则 $\phi$ 在 $X$ 中有唯一不动点.
 faq::kp1.5	定理 1.5.3（初值问题解的存在唯一性）怎么陈述?	设 $f(x,y)$ 在区域 $D$ 上连续且关于 $y$ 满足 Lipschitz 条件 $|f(x,y_1)-f(x,y_2)|\le{}L|y_1-y_2|$, 则当 $h&lt;\min\{a,\frac{\lambda}{M},\frac{1}{L}\}$ 时, 初值问题 $y'=f(x,y)$, $y(x_0)=y_0$ 在 $[x_0-h,x_0+h]$ 上有唯一解.
