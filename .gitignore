@@ -23,3 +23,6 @@ PDE-DEL
 FA-APPLY
 RESET-APPLY
 SPLIT-APPLY
+
+# ECDICT 全量词典(66MB), 只作本地数据源
+vocabulary/data/ecdict.csv
