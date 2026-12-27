@@ -1,0 +1,163 @@
+EVP 遗留孤儿 153 张(全部 reps=0 新卡)。
+
+== 短语/多词 (17) ==
+all right	voc::a2
+all-time	voc::c1
+because of	voc::a1
+decision-making	voc::c1
+e-commerce	voc::c1
+follow-up	voc::c1
+have to	voc::a1
+instead of	voc::a2
+large-scale	voc::c1
+line-up	voc::c1
+long-standing	voc::c1
+next to	voc::a1
+no one	voc::a1
+non-profit	voc::c1
+set-up	voc::c1
+start-up	voc::c1
+used to	voc::a2 voc::b1
+
+== 屈折形式(删候选) (41) ==
+accused	voc::c1
+associated	voc::b2
+based	voc::a2
+breathing	voc::b1
+colored	voc::b1
+connected	voc::a2
+covered	voc::b1
+curved	voc::b2
+damaging	voc::c1
+driving	voc::a2 voc::c1
+engaging	voc::c1
+flying	voc::a2
+folding	voc::b2
+gaming	voc::b2
+handling	voc::c1
+included	voc::a2
+integrated	voc::c1
+intended	voc::b2
+lesser	voc::c1
+listing	voc::c1
+located	voc::b1
+making	voc::b2
+matching	voc::b2
+mixed	voc::b2
+opposed	voc::b2
+passing	voc::c1
+pointed	voc::b2
+processing	voc::c1
+pronounced	voc::c1
+publishing	voc::b2
+racing	voc::b1
+reporting	voc::b2
+screening	voc::b2
+shaped	voc::b2
+situated	voc::c1
+sporting	voc::b2
+streaming	voc::c1
+testing	voc::b2
+trading	voc::b2
+voting	voc::b2
+warming	voc::b2
+
+== 派生/复合(留候选) (28) ==
+activation	voc::c1
+arguably	voc::c1
+broadcaster	voc::b2
+commissioner	voc::c1
+connectivity	voc::c1
+contender	voc::c1
+documentation	voc::c1
+empower	voc::c1
+festive	voc::c1
+fundraising	voc::c1
+governance	voc::c1
+infamous	voc::c1
+judgement	voc::b2
+marker	voc::b2
+meditation	voc::c1
+mobility	voc::c1
+nursing	voc::b2
+overly	voc::c1
+protester	voc::b2
+ranking	voc::c1
+relatively	voc::b2
+seeker	voc::b2
+settler	voc::b2
+sexuality	voc::c1
+shareholder	voc::c1
+specialized	voc::c1
+traveller	voc::a2
+unable	voc::b1
+
+== 纯单词(待源核验) (67) ==
+ah	voc::a2
+ai	voc::b1
+algorithm	voc::c1
+analytics	voc::c1
+architectural	voc::c1
+arms	voc::b2
+artwork	voc::b2
+backdrop	voc::c1
+battlefield	voc::c1
+benchmark	voc::c1
+bent	voc::b2
+councillor	voc::c1
+critique	voc::c1
+cryptocurrency	voc::c1
+demon	voc::c1
+drone	voc::c1
+duo	voc::c1
+encompass	voc::c1
+firearm	voc::c1
+footage	voc::c1
+fulfill	voc::b2
+generic	voc::c1
+genocide	voc::c1
+gig	voc::c1
+healthcare	voc::b2
+hub	voc::c1
+imagery	voc::c1
+info	voc::b2
+interface	voc::c1
+invoke	voc::c1
+irrelevant	voc::c1
+legislature	voc::c1
+marketplace	voc::c1
+mathematics	voc::a2
+memoir	voc::c1
+mitigate	voc::c1
+mob	voc::c1
+motorcycle	voc::a2
+niche	voc::c1
+offshore	voc::c1
+ought	voc::b1
+pandemic	voc::b2
+pastor	voc::c1
+pathway	voc::c1
+pipeline	voc::c1
+prioritize	voc::c1
+proceeds	voc::c1
+punk	voc::b2
+recount	voc::c1
+scam	voc::c1
+sequel	voc::c1
+spoken	voc::b1
+spokeswoman	voc::b2
+tactical	voc::c1
+tattoo	voc::b2
+teens	voc::b2
+timeline	voc::b2
+tonne	voc::b2
+trans	voc::c1
+tribunal	voc::c1
+tsunami	voc::b2
+vegan	voc::c1
+vibrant	voc::c1
+villain	voc::b2
+viral	voc::c1
+whilst	voc::b2
+wildfire	voc::c1
+

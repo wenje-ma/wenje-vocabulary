@@ -1,0 +1,46 @@
+本地牌组孤儿清理（2026-12-27）
+================================
+
+备份: collection.anki2.bak-20261227-orphan-cleanup（含 wal/shm）
+
+删除前 mdmath 笔记 8383 → 删除 205 → 现存 8178。
+- 英式旧形（美式在基线） 45
+- 边际词 hest / pe 2
+- 牛津独占遗留（短语/屈折/派生/纯单词） 151
+- 内部重复冗余副本 7（AM/a.m. 两张都保留）
+- 全部待删卡 reps=0，无复习进度损失。
+
+保留待后续对齐（不在本次删除）:
+- fulfill  nid 1798342393651  voc::b2  —— 基线 tsv 为英式 fulfil（cet4），属拼写方向待修；
+  对齐步骤将 tsv fulfil→fulfill，标签合并 cet4+b2，去重。
+- jetlag    nid 1798338255954  voc::cet4 —— 官方 cet4 词目，基线缺；对齐步骤补回 tsv
+  （美式写法 jet lag，音标 /ˈdʒet læɡ/，释义 飞行时差反应）。
+
+删除后复核:
+- 基线内 8176，剩余孤儿 2（即上面两张 HOLD）。
+- 剩余内部重复组仅 1: AM / a.m.（保留）。
+- 孤儿中复习记录 0。
+
+待新增（tsv 有、库无）= 9197 - 8176 = 1021，留待同步步骤。
+
+
+========== HOLD 卡处置完成（2026-12-27 晚） ==========
+备份: collection.anki2.bak-20261227-holds（含 wal/shm）。tsv 备份 list.tsv.bak-holds / cet4.tsv.bak-holds。
+
+tsv 侧（list.tsv + cet4.tsv）:
+- fulfil -> fulfill（美式），音标 fʊˈlfɪl，释义 实践，标签 voc::cet4；
+- 新增 jet lag，音标 ˈdʒɛt ˈlæɡ，释义 飞行时差反应，标签 voc::cet4；
+- 主表 9197 行，无重复 key、无空值；cet4 镜像 6536 行。
+
+库侧（Collection API，未动 cards 调度）:
+- 保留 nid 1798191474503: fulfil -> fulfill，背面 /fʊˈlfɪl/<br><br>实践，标签 cet4；
+- 保留 nid 1798338255954: jetlag -> jet lag，背面 /ˈdʒɛt ˈlæɡ/<br><br>飞行时差反应，标签 cet4；
+- 删除重复卡 nid 1798342393651（fulfill b2 陈旧标签副本）。
+
+复核: 现存 8177 笔记，基线内 8177，孤儿 0；保留两卡 reps=0；删除卡 reps=0，无进度损失。
+
+遗留（留待批量同步阶段对齐，本次不删）:
+- AM nid 1798334953026（动词 am，be 的单数第一人称，cet4/jun，对应主表 am）；
+- a.m. nid 1798338253339（上午缩写，sen， reps 0）：官方 levels 头词为动词 am，缩写非独立官方词目；
+  tsv 主表仅有动词 am，缩写条目缺失；sen 镜像残留一行 a.m.（镜像 2999 vs 主表 sen 2998），批量同步时按口径定夺去留与标签。
+- 音标 fʊˈlfɪl 待并入后续 15 条手工音标权威复核（标准 AmE 通常 fʊlˈfɪl）。

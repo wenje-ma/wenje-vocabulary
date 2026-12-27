@@ -1,0 +1,1029 @@
+== INFL 屈折(候选剔除) (126) ==
+abandoned	原形=abandon	voc::b2	被抛弃的
+accepted	原形=accept	voc::c1	公认的
+acclaimed	原形=acclaim	voc::c1	受称赞的
+addicted	原形=addict	voc::b2	沉溺于...的
+adopted	原形=adopt	voc::b2	被收养的
+ages	原形=age	voc::b1	年纪
+alarming	原形=alarm	voc::c1	使人惊恐的
+allied	原形=ally	voc::c2	联盟的
+arts	原形=art	voc::b2 voc::c1	文科
+astonished	原形=astonish	voc::b2	吃惊的
+athletics	原形=athletic	voc::b1	体育运动
+backpacking	原形=backpack	voc::b1	徒步旅行
+biased	原形=bias	voc::c1	有偏见的
+boiled	原形=boil	voc::a2	煮沸的
+boiling	原形=boil	voc::b2	沸腾的
+bothered	原形=bother	voc::b2	烦恼的
+burning	原形=burn	voc::b1	燃烧的
+caring	原形=car	voc::b2	体贴的
+catering	原形=cater	voc::b2	餐饮服务
+climbing	原形=climb	voc::a2	攀缘而登的
+coaching	原形=coach	voc::b2	辅导
+comforting	原形=comfort	voc::c2	安慰的
+conditions	原形=condition	voc::b1	条件
+congratulations	原形=congratulation	voc::a2	祝贺词
+contents	原形=content	voc::b1 voc::b2	目录
+days	原形=day	voc::c1	日子
+deserted	原形=desert	voc::c1	被遗弃的
+details	原形=detail	voc::a2	详细资料
+developed	原形=develop	voc::b2	发达的
+developing	原形=develop	voc::b2	发展中的
+dignified	原形=dignify	voc::c2	有尊严的
+directions	原形=direction	voc::a2	指示
+disgusted	原形=disgust	voc::c1	厌恶的
+distinguished	原形=distinguish	voc::b2	卓著的
+distressed	原形=distress	voc::c1	痛苦的
+distressing	原形=distress	voc::b2	使痛苦的
+disturbed	原形=disturb	voc::c2	心烦的
+dozens	原形=dozen	voc::c1	几十
+endangered	原形=endanger	voc::b2	有生命危险的
+exhausted	原形=exhaust	voc::b1	疲惫的
+exhausting	原形=exhaust	voc::b2	令人疲惫的
+expenses	原形=expense	voc::c1	开支
+facilities	原形=facility	voc::b1	设施
+feelings	原形=feeling	voc::b1	感情
+fulfilling	原形=fulfill	voc::c2	有成就感的
+funds	原形=fund	voc::c1	基金
+furnished	原形=furnish	voc::c1	配家具的
+gardens	原形=garden	voc::c1	花园
+genetics	原形=genetic	voc::b2	遗传学
+glasses	原形=glass	voc::a1	眼镜
+grilled	原形=grill	voc::a2	烤的
+grounds	原形=ground	voc::c2	理由
+growing	原形=grow	voc::b2	成长的
+guts	原形=gut	voc::b2 voc::c2	勇气
+guys	原形=guy	voc::b1	各位
+honored	原形=honor	voc::c1	荣幸的
+horrified	原形=horrify	voc::c2	惊骇的
+horrifying	原形=horrify	voc::c2	令人恐惧的
+hours	原形=hour	voc::b1	小时
+hundreds	原形=hundred	voc::b2	数百
+instructions	原形=instruction	voc::a2	指令
+ironing	原形=iron	voc::b1	熨烫
+justified	原形=justify	voc::c1	有道理的
+let's	原形=let'	voc::a2	让我们
+limitations	原形=limitation	voc::c1	局限性
+longing	原形=long	voc::c2	渴望
+lyrics	原形=lyric	voc::b2	歌词
+manners	原形=manner	voc::b2	礼貌
+masses	原形=mass	voc::b2	大众
+miles	原形=mile	voc::c1	英里
+millions	原形=million	voc::b2	数百万
+morals	原形=moral	voc::c2	道德
+needs	原形=need	voc::b2	需要
+nerves	原形=nerve	voc::b2 voc::c1	神经紧张
+notes	原形=not	voc::a2	票据
+others	原形=other	voc::b1 voc::b2	其他人
+outgoings	原形=outgoing	voc::c2	支出
+packed	原形=pack	voc::b2	充满...的
+premises	原形=premise	voc::c1	经营场所
+preparations	原形=preparation	voc::b2	准备工作
+prolonged	原形=prolong	voc::c1	持续很久的
+refreshing	原形=refresh	voc::c1	令人耳目一新的
+refreshments	原形=refreshment	voc::b1	茶点
+regards	原形=regard	voc::b1	问候
+relations	原形=relation	voc::b2	亲戚
+remaining	原形=remain	voc::b2	剩余的
+respected	原形=respect	voc::b2	受尊敬的
+restricted	原形=restrict	voc::c1	受限制的
+riches	原形=rich	voc::c2	财富
+roots	原形=root	voc::b2	根源
+sales	原形=sale	voc::b2	销售的
+savings	原形=saving	voc::b2	储蓄
+scales	原形=scale	voc::b2	天平
+sewing	原形=sew	voc::c1	缝纫
+shattered	原形=shatter	voc::c2	极度疲劳的
+skateboarding	原形=skateboard	voc::a2	滑板运动
+snowboarding	原形=snowboard	voc::a2	单板滑雪
+soaked	原形=soak	voc::b2	湿透的
+soaking	原形=soak	voc::b2	湿透的
+soaring	原形=soar	voc::c1	高涨的
+sports	原形=sport	voc::b1	体育运动
+staggering	原形=stagger	voc::c1	令人震惊的
+stairs	原形=stair	voc::a2	楼梯
+statistics	原形=statistic	voc::b2	统计学
+stranded	原形=strand	voc::c2	处于困境的
+stressed	原形=stress	voc::b1	感到有压力的
+studies	原形=study	voc::a2	学业
+sweets	原形=sweet	voc::a2	糖果
+talks	原形=talk	voc::c2	会谈
+terrified	原形=terrify	voc::b1	受惊吓的
+terrifying	原形=terrify	voc::b2	令人恐惧的
+things	原形=thing	voc::a1 voc::b1	东西
+thousands	原形=thousand	voc::b2	数千
+thrilling	原形=thrill	voc::b2	扣人心弦的
+ties	原形=tie	voc::c2	纽带
+tights	原形=tight	voc::a2	紧身衣裤
+times	原形=time	voc::b2	时代
+toilets	原形=toilet	voc::a2	厕所
+troops	原形=troop	voc::c2	部队
+turning	原形=turn	voc::b1	转弯处
+twisted	原形=twist	voc::b2 voc::c2	扭曲的
+undressed	原形=undress	voc::b2	不穿衣服的
+values	原形=value	voc::b2	价值观
+walking	原形=walk	voc::a2	步行
+winding	原形=wind	voc::b2	蜿蜒的
+worrying	原形=worry	voc::b2	使人烦恼的
+
+== DERIV 派生 (324) ==
+abruptly	voc::c2	突然地
+actively	voc::b2	活跃地
+adviser	voc::c1	顾问
+aggressively	voc::b2	侵略
+alternatively	voc::b2	非此即彼
+amazingly	voc::b1	令人惊讶地
+angrily	voc::b1	愤怒地
+anxiously	voc::b2	忧虑地
+appropriately	voc::b2	适当的
+archaeologist	voc::c1	考古学家
+artificially	voc::b2	人工地
+attainable	voc::c2	可到达的
+audition	voc::c1	试镜
+babysitter	voc::b1	临时替人看护婴幼儿者
+backpacker	voc::b1	背包旅行者
+beautifully	voc::b1	美好地
+beginner	voc::a2	初学者
+blindness	voc::c1 voc::c2	盲目
+blister	voc::c2	水疱
+blogger	voc::b1	写博客的人
+bravely	voc::b1	勇敢地
+breakable	voc::b2	会破的
+brightly	voc::b2	生辉地
+brilliantly	voc::b2	辉煌地
+builder	voc::b1	建立者
+carelessly	voc::b2	不注意地
+carelessness	voc::b2	粗心大意
+casually	voc::b2	随便地
+changeable	voc::c1	可改变的
+cheerfully	voc::b2	高高兴兴地
+cheerfulness	voc::c2	开朗
+cleaner	voc::a2	清洁工人
+closeness	voc::c1	亲近
+clumsiness	voc::c2	笨拙
+coldness	voc::c2	寒冷
+collocation	voc::b2	搭配
+comfortably	voc::b2	舒适地
+comprehensively	voc::c1	全面地
+conclusively	voc::c2	确凿地
+confidently	voc::b2	自信地
+congestion	voc::c1	拥挤
+continuously	voc::b2	不断地
+contraception	voc::c2	避孕
+conveniently	voc::b2	方便
+coolness	voc::c1 voc::c2	冷静
+counsellor	voc::c2	顾问
+courteous	voc::c2	彬彬有礼
+craziness	voc::c2	疯狂
+creatively	voc::b2	创造性地
+cruelly	voc::b2	残忍地
+culturally	voc::b2	文化上
+curiously	voc::b1 voc::b2	好奇地
+dangerously	voc::b1	危险
+decisively	voc::c2	果断地
+densely	voc::b2	浓密地
+desperation	voc::c2	绝望
+determiner	voc::b2	限定词
+diplomatically	voc::c2	在外交上
+dishonestly	voc::c1	不诚实地
+dishwasher	voc::b1	洗碟机
+disposable	voc::c2	一次性的
+disrespectful	voc::c2	失礼的
+dissatisfaction	voc::b2	不满
+eagerly	voc::b2	渴望地
+eagerness	voc::b2	渴望
+ecologically	voc::b2	从生态学的观点看
+elegantly	voc::b2	优美地
+emotionally	voc::b2	在情绪上
+entertainer	voc::b2	表演娱乐节目的人
+environmentally	voc::b2	环境上
+envision	voc::c1	想象
+evidently	voc::b2	明显地
+exceptionally	voc::c1	特殊地
+excitedly	voc::b1	兴奋地
+extraordinarily	voc::b2	非凡地
+fantastically	voc::b2	极其
+faultless	voc::c2	完美的
+fearless	voc::c2	大胆的
+financially	voc::b2	金融上
+fluently	voc::b2	流利地
+foolishly	voc::b2	愚笨地
+footballer	voc::a2	足球员
+forgiveness	voc::c2	宽恕
+formally	voc::c1	正式地
+freezer	voc::b1	冰柜
+friendliness	voc::b2	友好
+fundamentally	voc::c2	根本上
+furiously	voc::b2	狂暴地
+generalization	voc::c1	一般化
+generously	voc::b2	宽大地
+globally	voc::b2	全局地
+goalkeeper	voc::b1	守门员
+greatness	voc::b2	伟大
+hairdresser	voc::b1	美发师
+hairdryer	voc::b1	干发器
+harshly	voc::c2	严厉地
+headteacher	voc::a2	校长
+heavenly	voc::c1	天上的
+historically	voc::c1	历史上地
+homelessness	voc::c2	无家可归
+honestly	voc::b1 voc::b2	真诚地
+hopelessly	voc::c2	绝望地
+humility	voc::c2	谦逊
+ideally	voc::b2	完美地
+illegally	voc::b2	非法地
+impatiently	voc::b2	不耐烦
+importantly	voc::b2	重要地
+inappropriately	voc::c1	不恰当
+inconceivable	voc::c2	不能想象的
+incurable	voc::c2	不能医治的
+indefinitely	voc::c2	无期限地
+independently	voc::b2	独立地
+indirectly	voc::c1	间接
+indisputable	voc::c2	无争论之余地的
+individuality	voc::c2	个性
+individually	voc::c1	以个人身分
+industrialization	voc::c1	工业化
+inevitably	voc::c1	不可避免地
+inexplicable	voc::c2	不能说明的
+infinitely	voc::c2	无限地
+informally	voc::c1	非正式地
+innocently	voc::b2	纯洁地
+insecurity	voc::c2	不安
+inseparable	voc::c2	不能分的
+intellectually	voc::c2	智力上
+intensely	voc::c2	强烈地
+intensively	voc::c1	强烈地
+interestingly	voc::c1	有趣地
+internally	voc::c1	内部的
+internationally	voc::b1	国际性地
+intolerable	voc::c2	无法忍受的
+jealously	voc::b2	嫉妒
+jointly	voc::c1	共同地
+justifiable	voc::c2	可辩解的
+knowingly	voc::c2	故意地
+legally	voc::b2	法律上
+lighter	voc::b1	打火机
+lightly	voc::b1 voc::c1	轻轻地
+logically	voc::c2	逻辑上
+luckily	voc::b1	幸运地
+magnificently	voc::c1	壮丽地
+marvelous	voc::b1	极好的
+medically	voc::c2	医学上
+mediocrity	voc::c2	平庸
+mentally	voc::b2	心理上
+merciless	voc::c2	残忍的
+misinterpretation	voc::c2	误解
+moderately	voc::c2	适度地
+modestly	voc::c1 voc::c2	谦虚地
+morally	voc::b2	道德上
+murderer	voc::b1	凶手
+musically	voc::c2	音乐上
+mysteriously	voc::c1	神秘地
+needless	voc::c2	不需要的
+negatively	voc::b2	否定地
+nervously	voc::b2	焦急地
+nervousness	voc::c1	紧张
+normality	voc::c2	常态
+noticeably	voc::c1	明显地
+nutritious	voc::c1	有营养的
+objectively	voc::c1	客观地
+officially	voc::c1	官方地
+openness	voc::c2	坦率
+outnumber	voc::c1	数量超过
+passionately	voc::b2	热情地
+patiently	voc::b2	耐心地
+payable	voc::c1	可付的
+peacefully	voc::b2	平静地
+pharmacist	voc::b2	药师
+physically	voc::b2	身体上
+pitiful	voc::c2	可怜的
+pleasantly	voc::b1	愉快地
+pleasurable	voc::c1	快乐的
+politely	voc::b1	有礼貌地
+politically	voc::c1	政治上
+positively	voc::b2	明确地
+powerfully	voc::b2	强有力
+practically	voc::b2	几乎
+preferably	voc::b2	更可取地
+presenter	voc::b2	节目主持人
+privately	voc::b2	秘密地
+profoundly	voc::c2	深深地
+programmer	voc::c1	程序员
+promptly	voc::b2	敏捷地
+protagonist	voc::c2	主人公
+proudly	voc::b2	自豪地
+provider	voc::c1	供应者
+psychologically	voc::b2	心理上
+publisher	voc::b2	出版者
+pullover	voc::b1	套头毛衣
+punctuation	voc::b1	标点
+questionable	voc::c2	可疑的
+racially	voc::c1	种族上
+radically	voc::c1	根本地
+randomly	voc::c1	随机地
+readiness	voc::c1 voc::c2	准备就绪
+realistically	voc::c1 voc::c2	写实地
+recollection	voc::c2	记忆
+reconsider	voc::c1	再考虑
+redevelopment	voc::c1	再开发
+relentlessly	voc::c2	无情地
+reluctantly	voc::c1	不情愿地
+remarkably	voc::c1	显著地
+respectfully	voc::c2	尊敬地
+richness	voc::c1	丰富
+rightly	voc::b2	合适地
+rudeness	voc::c1	无礼
+satisfactorily	voc::c1	令人满意地
+scientifically	voc::b2	合乎科学地
+scooter	voc::a2	小型摩托车
+secretly	voc::b1	秘密地
+selfishness	voc::c1	自我中心
+senseless	voc::c2	无意义的
+sensibility	voc::c2	感性
+sensibly	voc::c1	容易感知地
+separately	voc::b2	分开地
+serenity	voc::c2	宁静
+sharply	voc::b2	锐利地
+shopkeeper	voc::b2	零售商人
+shudder	voc::c2	战栗
+sickness	voc::b2	疾病
+silently	voc::b2	默默地
+simplification	voc::c2	简化
+smoothly	voc::b2 voc::c2	平滑地
+softness	voc::b2	柔和
+sparsely	voc::c2	稀疏地
+speciality	voc::c1	特色菜
+specially	voc::b1	特别地
+spiritually	voc::c2	在精神上地
+spotless	voc::c2	无脏污的
+squander	voc::c2	浪费
+stepfather	voc::b2	继父
+stepmother	voc::b2	继母
+stopover	voc::b2	中途停留
+strangely	voc::b2	奇怪地
+strategically	voc::c2	在战略上
+strenuous	voc::c2	费力的
+striker	voc::c1 voc::c2	前锋
+stubbornness	voc::c2	固执
+subconsciously	voc::c2	潜意识地
+sufferer	voc::c2	受难者
+sufficiently	voc::c1	足够
+suitability	voc::c1	适合
+suitably	voc::b2	合适地
+superficially	voc::c2	表面上
+superfluous	voc::c2	多余的
+surprisingly	voc::b1	使人惊奇
+suspiciously	voc::b2	猜疑地
+swiftly	voc::c2	很快地
+syllable	voc::b2	音节
+synonymous	voc::c2	同义词的
+tactless	voc::c2	失礼的
+takeover	voc::c1	收购
+tasteful	voc::c2	有品味的
+tasteless	voc::c1 voc::c2	没味道的
+technically	voc::c1 voc::c2	技术上
+technologically	voc::c1	技术上地
+tenderness	voc::c2	温柔
+theoretically	voc::c2	理论上
+thinker	voc::c2	思想者
+thoughtfully	voc::c2	沉思地
+thoughtless	voc::c2	欠考虑的
+tightly	voc::b2	紧紧地
+timetable	voc::a2 voc::b1 voc::b2	时间表
+tiredness	voc::b2	疲劳
+toddler	voc::c2	学步儿童
+toughness	voc::c2	坚韧
+traditionally	voc::b2	传统上
+traveler	voc::b1	旅行者
+tremendously	voc::b2	极大地
+unaffordable	voc::c1	买不起的
+unanimously	voc::c2	一致同意地
+unattainable	voc::c2	难以达到
+unavailable	voc::b2 voc::c1	得不到的
+unavoidable	voc::c1	不可避免的
+unavoidably	voc::c2	不可避免地
+unbearable	voc::b2	无法忍受的
+unbelievable	voc::b1 voc::b2	难以置信的
+uncomfortably	voc::c1	不舒适地
+unconsciously	voc::c2	无意识地
+undeniable	voc::c1	不可否认的
+undeniably	voc::c2	确凿无疑地
+understandable	voc::b2	可以理解的
+understandably	voc::c1	可以理解地
+underwater	voc::b2	在水中的
+undesirable	voc::c2	不受欢迎的
+uneventful	voc::c2	平静的
+unexpectedly	voc::b2	想不到的
+unfairly	voc::b2	不正当地
+unfashionable	voc::b2	不流行的
+unfavorable	voc::c2	不适宜的
+unforgettable	voc::b1	忘不了的
+unfriendly	voc::b1	不友善的
+unhappiness	voc::b2	苦恼
+unhelpful	voc::b2 voc::c1	不起帮助作用的
+unimaginable	voc::c2	不能想象的
+universally	voc::c1	普遍地
+unnecessarily	voc::c1	不必要地
+unpredictable	voc::b2	不可预知的
+unquestionably	voc::c1	毫无疑问
+unreasonable	voc::b2	不合理的
+unreasonably	voc::c1	不合理地
+unreliable	voc::b2	不可靠的
+unscrupulous	voc::c2	无道德原则的
+unsuccessful	voc::b2	不成功的
+unsuccessfully	voc::c1	不成功地
+unsuitable	voc::b2	不适合的
+unsustainable	voc::c2	无法支撑的
+unthinkable	voc::c1	难以想象的
+unwillingly	voc::c1	不情愿地
+unwillingness	voc::c1	不情愿
+urgently	voc::b1	急切地
+usefulness	voc::c1	实用性
+vaguely	voc::c2	含糊地
+vandalism	voc::c2	蓄意破坏
+violently	voc::b2	猛烈地
+visibly	voc::c2	明显地
+vitally	voc::c2	至关重要地
+vivacious	voc::c2	活泼的
+vividly	voc::b2	生动地
+voluntarily	voc::c2	自愿地
+wholeheartedly	voc::c2	全心全意地
+willingly	voc::b2	自动地
+wrongly	voc::b2	错误地
+
+== BASE 基础词 (494) ==
+advert	voc::b1	广告
+alphabetical	voc::b2	依字母顺序的
+alright	voc::a1 voc::a2 voc::b1	好吧
+aluminium	voc::b2	铝
+amused	voc::b2	愉快的
+analog	voc::cet6	类似物
+analytical	voc::c1	分析的
+antisocial	voc::c1	反社会的
+apostrophe	voc::b2	撇号
+appall	voc::cet6	使惊骇
+archaeology	voc::c1	考古学
+arid	voc::c2	干燥的
+armchair	voc::a2	扶手椅
+aspirin	voc::b1	阿斯匹林
+aubergine	voc::b2	茄子
+babysit	voc::b1	照看婴孩
+backache	voc::b1	背痛
+backpack	voc::b1	背包
+baker	voc::b1	面包师
+barman	voc::b1	酒吧男招待
+bikini	voc::b2	大爆炸
+bilingual	voc::c1	双语的
+bland	voc::c2	平淡的
+boldly	voc::b2	大胆地
+bomber	voc::b2 voc::c2	轰炸机
+bookcase	voc::a2	书架
+booklet	voc::b2	小册子
+bookmark	voc::b2	书签
+bookshelf	voc::a2	书架
+bookshop	voc::a2	书店
+bossy	voc::b2	专横的
+bra	voc::b2	文胸
+bracelet	voc::b1	手镯
+breathtaking	voc::b2	惊人的
+broccoli	voc::b1	花椰菜
+bun	voc::b2	小面包
+burger	voc::a2	汉堡包
+burgle	voc::b2	破门盗窃
+businesswoman	voc::a2	商人
+calmly	voc::b2	平静地
+campsite	voc::b1	营地
+canned	voc::b2	罐装的
+cardigan	voc::b2	开襟毛衣
+carefree	voc::c2	无忧无虑的
+carnival	voc::b2	嘉年华会
+cashpoint	voc::b1	自动取款机
+casserole	voc::c2	炖菜
+cd	voc::a1	光盘
+cello	voc::b2	大提琴
+charisma	voc::c2	个人魅力
+charismatic	voc::c2	有魅力的
+chatty	voc::c1	饶舌的
+checkout	voc::b1	结账处
+cheeky	voc::b2	冒失的
+cherry	voc::b2	樱桃
+chili	voc::a2	红辣椒
+clichéd	voc::c2	陈腐的
+coastline	voc::c2	海岸线
+cod	voc::b1	鳕
+cola	voc::a2	可乐
+committed	voc::c2	尽心尽力的
+compulsive	voc::c2	强迫性的
+consonant	voc::b1	辅音
+constructive	voc::c1	建设性的
+contraceptive	voc::c2	避孕的
+cosy	voc::b1	温暖舒适的
+craving	voc::c2	渴望
+crossroads	voc::b2	十字路口
+curry	voc::a2	咖哩粉
+cursor	voc::b2	游标
+cutback	voc::c1	削减
+cutlery	voc::c2	餐具
+cv	voc::b1	简历
+damaged	voc::b1	被损坏的
+dated	voc::c2	过时的
+daycare	voc::c1	日托
+daydream	voc::c1	白日梦
+daytime	voc::b2	白天
+dazed	voc::c2	茫然的
+dazzling	voc::c2	眼花缭乱的
+debit	voc::b2	借记
+decaffeinated	voc::c2	脱去咖啡因的
+deceased	voc::c2	已故的
+deepen	voc::c1 voc::c2	深化
+definitive	voc::c2	明确的
+demolish	voc::b2 voc::c2	毁坏
+denim	voc::b2	斜纹粗棉布
+deodorant	voc::c1	止汗剂
+deprived	voc::c1	穷困的
+devastated	voc::c1	被摧毁的
+devoted	voc::b2	忠诚的
+diarrhoea	voc::c2	腹泻
+dice	voc::c2	骰子
+disadvantaged	voc::c1	弱势的
+disc	voc::b1 voc::b2 voc::c2	圆盘
+discomfort	voc::c1 voc::c2	不适
+discontent	voc::c1	不满
+disgrace	voc::b2	耻辱
+dishonesty	voc::b2	不诚实
+disillusioned	voc::c2	幻想破灭了的
+disloyal	voc::c2	不忠的
+disorganized	voc::b2	无组织的
+disqualify	voc::c2	使不适合
+disrespect	voc::c1	不敬
+dissatisfied	voc::b2	不满的
+diver	voc::b1	潜水者
+divided	voc::b2	分开的
+diving	voc::b1	潜水
+dj	voc::b1	唱片流行音乐节目播音员
+dna	voc::c2	脱氧核糖核酸
+doorway	voc::c2	门口
+downhill	voc::c2	下坡的
+downside	voc::c1	不利之处
+dr	voc::a2	博士
+draught	voc::c1	气流
+dustbin	voc::b1	垃圾箱
+duvet	voc::b1	羽绒被
+dvd	voc::a1	影碟
+earache	voc::b1	耳朵痛
+earring	voc::a2	耳环
+elated	voc::c2	兴高采烈的
+elusive	voc::c2	难以捉摸的
+empathy	voc::c2	同理心
+engrossed	voc::c2	全神贯注的
+estimated	voc::b2	估算的
+extrovert	voc::c1	外向性格的人
+eyelash	voc::b2	睫毛
+eyelid	voc::b2	眼皮
+fanatic	voc::c2	狂热者
+faraway	voc::c2	遥远
+fascinated	voc::b2	着迷的
+fatty	voc::c1	肥胖的
+filthy	voc::c1	污秽的
+finely	voc::b2	雅致地
+fingernail	voc::b2	指甲
+flair	voc::c1 voc::c2	天赋
+flashback	voc::c2	倒叙
+flatten	voc::c2	压平
+floppy	voc::c2	松软的
+flute	voc::b1	笛
+folder	voc::a2 voc::b1	文件夹
+footstep	voc::c1	脚步
+forbidden	voc::b1	被禁止的
+frail	voc::c2	脆弱的
+freezing	voc::b1	冰冻的
+frenzy	voc::c2	疯狂
+fried	voc::a2	油炸的
+fumes	voc::c1	废气
+furthest	voc::b1	最远的
+fussy	voc::c2	挑剔的
+gently	voc::b2	温和地
+gerund	voc::c1	动名词
+google	voc::b2	谷歌
+granddad	voc::a2	爷爷
+grandma	voc::a2	奶奶
+grandpa	voc::a2	爷爷
+granny	voc::a2	奶奶
+gripping	voc::c1	扣人心弦的
+groom	voc::b1	马夫
+grumpy	voc::c1	性情乖戾的
+guidebook	voc::a2	指南
+gymnastic	voc::b2	体操的
+haircut	voc::b1	理发
+handball	voc::b1	手球
+handout	voc::b2	讲义
+heater	voc::b1	加热器
+helper	voc::b2	帮忙者
+hitchhike	voc::b1	搭便车
+hood	voc::b2	兜帽
+hostel	voc::b1	青年招待所
+humiliated	voc::c2	感到羞愧的
+humiliating	voc::c2	丢脸的
+icily	voc::c2	冷冰冰地
+id	voc::a2	身份证
+immature	voc::c2	不成熟的
+immoral	voc::b2	不道德的
+immortal	voc::c2	不朽的
+imperfect	voc::c1	不完美的
+impersonal	voc::c1	冷淡的
+impolite	voc::b2	无礼的
+improved	voc::b2	改良的
+inaccuracy	voc::c1	不准确
+inaccurate	voc::b2	错误的
+inconsiderate	voc::c2	不顾别人的
+inconvenience	voc::c1	不便
+inconvenient	voc::b2	不便的
+industrialized	voc::c1	工业化的
+inedible	voc::c1	不适于食用的
+inefficient	voc::c1	无效率的
+inexpensive	voc::b1	便宜的
+inexperienced	voc::b2	无经验的
+infancy	voc::c2	幼年
+influx	voc::c2	流入
+inhuman	voc::c2	残忍的
+innate	voc::c2	先天的
+insecure	voc::c1 voc::c2	不安全的
+insensitive	voc::c1	对...没有感觉的
+insignificant	voc::c1	无关紧要的
+insomnia	voc::c2	失眠症
+intolerance	voc::c2	不宽容
+intolerant	voc::c2	不容忍的
+intransitive	voc::b2	不及物的
+introvert	voc::c2	个性内向者
+irresistible	voc::c2	不可抵抗的
+irresponsible	voc::b2	不负责任的
+irreversible	voc::c2	不可逆的
+irritated	voc::b2	被激怒的
+itch	voc::b2	痒
+itinerary	voc::c1	旅程
+jogging	voc::b1	慢跑
+jug	voc::b1	水壶
+juggle	voc::c2	变戏法
+jumper	voc::a2	针织套衫
+keeper	voc::b1	看守人
+killer	voc::b1	杀手
+kindly	voc::b1	亲切地
+kitten	voc::b1	小猫
+knickers	voc::b1	女式短裤
+known	voc::b2	已知的
+knuckle	voc::c2	指节
+landlady	voc::b2	女房东
+leek	voc::b2	韭葱
+lengthen	voc::c1	加长
+leopard	voc::b2	豹
+lessen	voc::c1	减少
+lettuce	voc::b1	生菜
+lifespan	voc::c2	寿命
+loathe	voc::c2	厌恶
+loathing	voc::c2	非常讨厌
+loft	voc::c2	阁楼
+lunchtime	voc::a2	午餐时间
+maker	voc::b2	制造者
+mango	voc::a2	芒果
+materialistic	voc::c2	拜金的
+mediocre	voc::c2	不好不坏的
+millennium	voc::c2	千禧年
+misbehave	voc::c1	行为无礼貌
+mishap	voc::c2	不幸之事
+misinform	voc::c1	提供错误消息
+misinterpret	voc::c2	曲解
+misplace	voc::c2	放错地方
+misuse	voc::c1	误用
+moonlight	voc::b2	月光
+motivated	voc::b2	有干劲的
+motorbike	voc::a2	机动脚踏两用车
+muddle	voc::c2	混乱
+muddled	voc::c2	混乱的
+mumble	voc::b2	喃喃而语
+mundane	voc::c1	平淡的
+mustache	voc::b1	小胡子
+mustard	voc::c1	芥末
+naivete	voc::cet4	无邪的行为
+neatly	voc::c1	整洁地
+nicely	voc::b2	漂亮地
+nightclub	voc::b1	夜总会
+nightlife	voc::b1	夜生活
+nostalgia	voc::c2	乡愁
+nostalgic	voc::c2	乡愁的
+nostril	voc::c2	鼻孔
+noticeboard	voc::b1	布告栏
+nutritional	voc::c1	营养的
+obsolete	voc::c1	过时的
+oddly	voc::c2	奇怪地
+omelet	voc::a2	煎蛋卷
+orchestral	voc::b2	管弦乐队的
+outweigh	voc::c1	比…更重要
+overboard	voc::c2	落水
+overcrowded	voc::c1	挤满的
+overdo	voc::c1	做得过分
+overdraft	voc::c1	透支
+overdrawn	voc::c1	透支的
+overestimate	voc::c1	高估
+overload	voc::c2	超载
+overview	voc::c1	概述
+overweight	voc::b2	过重
+overworked	voc::c1	工作过度的
+pajamas	voc::b2	睡衣裤
+paperwork	voc::b2	日常文书工作
+paramount	voc::c2	最重要的
+pc	voc::a2	个人电脑
+pence	voc::a2	便士
+perk	voc::c1	津贴
+petrified	voc::b2	惊呆的
+phenomenal	voc::c2	非凡的
+photocopy	voc::b1	影印
+pineapple	voc::b1	凤梨
+pinpoint	voc::c2	精准指出
+plow	voc::cet4	犁
+plump	voc::c2	圆胖的
+policewoman	voc::a2	女警察
+pony	voc::c1	矮种马
+poorly	voc::c1	身体不适
+posh	voc::b2 voc::c2	豪华的
+postal	voc::c1	邮政的
+pragmatic	voc::c2	务实的
+prawn	voc::b2	对虾
+prefix	voc::b2	前缀
+prejudiced	voc::c1	怀偏见的
+proposed	voc::b2	被提议的
+prostitute	voc::c1	妓女
+puppy	voc::b1	小狗
+puzzled	voc::b2	困惑的
+quaint	voc::c2	古雅的
+racket	voc::a2 voc::c2	球拍
+rainforest	voc::b1	雨林
+razor	voc::b2	剃刀
+readership	voc::c1	读者人数
+readjust	voc::c1 voc::c2	重新调整
+rearrange	voc::b2	再排列
+reassuring	voc::c1	安心的
+recharge	voc::c1	再充电
+recollect	voc::c2	回忆
+reconstruct	voc::c1 voc::c2	重建
+recreate	voc::c1	休闲放松
+rectangle	voc::c1	长方形
+rectangular	voc::b2	成直角的
+recycled	voc::b1	回收利用
+recycling	voc::b1	再循环
+redevelop	voc::c1	重新开发
+redistribute	voc::c2	重新分配
+refined	voc::c2	精炼的
+relocate	voc::c1	重新安置
+remorse	voc::c2	懊悔
+reorganize	voc::c1	改组
+reptile	voc::c1	爬行动物
+resilient	voc::c2	有韧性的
+restart	voc::c1	重新开始
+restructure	voc::c2	重组
+rethink	voc::c1	再想
+rewrite	voc::b2	重写
+roommate	voc::b2	住在同室的人
+roundabout	voc::a2	环岛
+rudely	voc::c1	无礼地
+safely	voc::b1	安全地
+salesperson	voc::a2	售货员
+saleswoman	voc::b1	女店员
+sandal	voc::b1	凉鞋
+sandy	voc::b1	沙的
+sane	voc::c2	神智健全的
+saucepan	voc::b1	炖锅
+scheduled	voc::b2	预定的
+schoolchild	voc::a2	学龄儿童
+scruffy	voc::c2	邋遢的
+secluded	voc::c2	僻静的
+sedentary	voc::c2	久坐的
+seller	voc::b1	卖家
+serene	voc::c2	宁静的
+server	voc::b1	服务器
+shaken	voc::c2	受惊的
+shampoo	voc::a2	洗发水
+shorten	voc::c1	弄短
+signpost	voc::b1	路标
+siren	voc::c2	警报器
+slang	voc::c1	俚语
+smoker	voc::b2	吸烟者
+snore	voc::b2	鼾声
+snowboard	voc::b1	滑雪板
+softly	voc::b1	柔和地
+soothing	voc::c2	抚慰的
+soundtrack	voc::b2	配乐
+soya	voc::c1	大豆
+spam	voc::c1	垃圾邮件
+sparkling	voc::b2 voc::c1	闪闪发光的
+spinach	voc::b1	菠菜
+sporty	voc::c1	健壮的
+spreadsheet	voc::b2	电子数据表
+squash	voc::b1 voc::b2	壁球
+squeak	voc::c2	吱吱声
+squeaky	voc::c2	吱吱响的
+stamina	voc::c1	耐力
+stardom	voc::c2	明星地位
+starving	voc::b2	挨饿的
+stereotypical	voc::c2	典型的
+storey	voc::b2	楼层
+structured	voc::c2	有结构的
+stuck	voc::b2 voc::c1	卡住的
+stunned	voc::c2	受惊的
+subtitles	voc::c1	字幕
+succumb	voc::c2	屈从
+suffix	voc::b2	后缀
+sunbathe	voc::b1	日光浴
+sunglasses	voc::a2	太阳眼镜
+superlative	voc::a2	最高级
+supernatural	voc::b2	超自然的
+swan	voc::b2	天鹅
+sweatshirt	voc::b1	运动衫
+swollen	voc::b2	肿大的
+syllabus	voc::c2	教学大纲
+tabloid	voc::b2	小报
+takeaway	voc::b1	外卖
+teaspoon	voc::b2	茶匙
+techno	voc::c1	电子音乐
+telly	voc::c1	电视
+thriving	voc::c2	兴旺的
+thunderstorm	voc::a2	雷暴雨
+toenail	voc::b2	脚趾甲
+tomb	voc::b2	坟墓
+toothbrush	voc::a2	牙刷
+toothpaste	voc::b1	牙膏
+torrential	voc::c2	奔流的
+totalitarian	voc::c2	极权主义的
+tracksuit	voc::b1	径赛服
+trader	voc::c2	商人
+transitive	voc::b2	及物的
+trekking	voc::b2	艰苦跋涉
+trilogy	voc::c2	三部曲
+trustworthy	voc::c1	可信赖的
+tuna	voc::b1	金枪鱼
+unaffected	voc::c2	不矫揉造作的
+unattractive	voc::b2 voc::c1	无吸引力的
+unaware	voc::b2	未认识到的
+unbalanced	voc::c2	不平衡的
+unbiased	voc::c2	没有偏见的
+unchanged	voc::b2	无变化的
+unclear	voc::b2	不易了解的
+uncommon	voc::c1	不寻常的
+unconditional	voc::c2	无条件的
+unconventional	voc::c1	不依惯例的
+underpaid	voc::c1	工资过低的
+underpants	voc::b1	衬裤
+underway	voc::c2	进行中
+undeveloped	voc::c2	未充分发育的
+undoubted	voc::c2	无疑的
+undress	voc::b1	脱衣服
+undue	voc::c2	过分的
+unethical	voc::c2	不道德的
+uneven	voc::c2	不平坦的
+unfamiliar	voc::b2	不熟悉的
+unfit	voc::b1 voc::b2	身体不适的
+unforeseen	voc::c1	未预料的
+unhealthy	voc::b1	不健康的
+unimportant	voc::b1	不重要的
+uninhabited	voc::c2	无人居住的
+uninterested	voc::b1	不感兴趣的
+uninteresting	voc::b1	引不起兴趣的
+unjustified	voc::c1	没有根据的
+unkind	voc::b1	不仁慈的
+unlimited	voc::b2	无限的
+unload	voc::c1 voc::c2	卸货
+unlock	voc::b2	开...的锁
+unlucky	voc::b1	不吉利的
+unmarried	voc::c1	未婚的
+unnatural	voc::b2	不自然的
+unnoticed	voc::c1	不被注意的
+unpack	voc::b1	打开行李
+unpaid	voc::c1	无偿的
+unpopular	voc::b2	不得人心的
+unproductive	voc::c1	效率低的
+unprofessional	voc::c1	不专业的
+unqualified	voc::c1	不合格的
+unreal	voc::c1	不真实的
+unrealistic	voc::b2	不切实际的
+unrelated	voc::c1	无关的
+unrest	voc::c2	动乱
+unsafe	voc::c1	不安全的
+unsatisfactory	voc::b2	不令人满意的
+unsolved	voc::c1	未解决的
+unspoiled	voc::c1	未遭破坏的
+unsure	voc::b2	不肯定的
+untidy	voc::b1	不整齐的
+untie	voc::b2	解开
+untouched	voc::c1	未受触动的
+untrue	voc::c1	不真实的
+unwanted	voc::c1	没人要的
+unwell	voc::b1	不舒服的
+unwilling	voc::b2	不愿意的
+unwind	voc::c1 voc::c2	放松
+unwise	voc::c2	愚蠢的
+upbringing	voc::b2	教养
+uphill	voc::c2	上坡的
+upkeep	voc::c2	维持
+vet	voc::b1	兽医
+vine	voc::c1	藤
+vomit	voc::c2	呕吐
+vowel	voc::b1	元音
+waitress	voc::a1	女侍者
+walker	voc::c1	徒步者
+warmly	voc::b2	亲切地
+wasp	voc::b2	黄蜂
+waterfall	voc::b1	瀑布
+webcam	voc::b1	网络摄像头
+wheelchair	voc::b1	轮椅
+whim	voc::c2	一时的兴致
+wildly	voc::b2 voc::c2	狂暴地
+windshield	voc::b1	挡风玻璃
+windsurfing	voc::b1	帆板运动
+wisely	voc::c1	聪明地
+withdrawn	voc::c2	孤僻的
+woodland	voc::c2	林地
+workaholic	voc::c2	工作迷
+wrinkled	voc::c2	有皱纹的
+xenophobia	voc::c2	仇外
+zebra	voc::b2	斑马
+zucchini	voc::b1	西葫芦
+
+== COMP 复合/多词 (77) ==
+bad-tempered	voc::b2	脾气不好的
+broad-minded	voc::c2	宽宏大量的
+brother-in-law	voc::b2	姐夫
+cd-rom	voc::b1	光盘
+cutting-edge	voc::c1	前沿的
+daughter-in-law	voc::b2	儿媳
+day-to-day	voc::c1	日常的
+down-to-earth	voc::c1	实际的
+duty-free	voc::b1	免税的
+face-to-face	voc::b1	面对面
+father-in-law	voc::b2	岳父
+first-floor	voc::b1	一楼
+good-looking	voc::a2	相貌好看的
+grown-up	voc::b2	成熟的
+half-price	voc::a2	半价
+hand-held	voc::b1	手提式的
+hard-working	voc::b2	努力工作
+hi-tech	voc::b2	高技术的
+hip-hop	voc::a2	嬉蹦舞乐曲
+laid-back	voc::c2	懒散的
+last-minute	voc::b2	最后的
+left-hand	voc::a2	左侧的
+left-wing	voc::c1	左派的
+long-distance	voc::b2	长途的
+long-lasting	voc::c2	持久的
+long-running	voc::c2	长期上演的
+middle-aged	voc::b1	中年的
+mother-in-law	voc::b2	婆婆
+narrow-minded	voc::c1	气量小的
+never-ending	voc::c1	不停的
+next-door	voc::b1	隔壁的
+non-existent	voc::c1	不存在的
+non-smoking	voc::b2	禁烟的
+off-putting	voc::c2	令人厌恶的
+open-minded	voc::c1	思想开阔的
+out-of-date	voc::b1	旧式的
+pen pal	voc::a2	笔友
+right-hand	voc::a2	用右手的
+right-wing	voc::c2	右翼的
+rip-off	voc::c1	敲诈
+self-assurance	voc::c2	自信
+self-assured	voc::c2	有自信的
+self-awareness	voc::c2	自我意识
+self-catering	voc::c1	自给的
+self-centered	voc::c1	自我中心的
+self-confidence	voc::b2	自信
+self-confident	voc::b2	自信的
+self-conscious	voc::c1	自觉的
+self-control	voc::c2	自律
+self-discipline	voc::c2	自律
+self-esteem	voc::c1	自尊
+self-made	voc::c2	白手起家的
+self-reliance	voc::c2	自立
+self-reliant	voc::c2	自力更生的
+self-respect	voc::c2	自尊
+self-service	voc::b1	自我服务
+self-sufficient	voc::c2	自给自足的
+semi-detached	voc::c1	半独立式的
+semi-final	voc::b2	半决赛
+short-sighted	voc::c2	近视的
+sister-in-law	voc::b2	姑
+son-in-law	voc::b2	女婿
+state-of-the-art	voc::c1	最先进的
+time-consuming	voc::c1	耗时的
+upper-class	voc::c1	上层阶级的
+washing-up	voc::a2	洗餐具
+well-balanced	voc::b2 voc::c1	匀称的
+well-built	voc::b2	结实的
+well-dressed	voc::b1	穿得很体面的
+well-educated	voc::c1	受过良好教育的
+well-equipped	voc::c1	设备很好的
+well-informed	voc::c1	消息灵通的
+well-organized	voc::b2	有序的
+well-paid	voc::b2	高工资的
+well-qualified	voc::c1	完全具备条件的
+working-class	voc::c1	工人阶级的
+would-be	voc::c2	自封的
+

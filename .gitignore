@@ -1,6 +1,4 @@
 *.log
-
-*.bak-*
 *.backup-*
 *.old.py
 
@@ -24,5 +22,7 @@ FA-APPLY
 RESET-APPLY
 SPLIT-APPLY
 
-# ECDICT 全量词典(66MB), 只作本地数据源
-vocabulary/data/ecdict.csv
+# 大体积词典/发音源, 只作本地数据源, 不进仓
+bak/ecdict.tsv
+bak/data/cmudict.dict
+bak/data/cmudict.phones

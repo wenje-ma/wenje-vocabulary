@@ -1,0 +1,212 @@
+待删孤儿共 200 张, 全部 reps=0 新卡。
+
+== EVP 词表 | 屈折/派生形式 (69) ==
+accused	voc::c1
+activation	voc::c1
+arguably	voc::c1
+associated	voc::b2
+based	voc::a2
+breathing	voc::b1
+broadcaster	voc::b2
+colored	voc::b1
+commissioner	voc::c1
+connected	voc::a2
+connectivity	voc::c1
+contender	voc::c1
+covered	voc::b1
+curved	voc::b2
+damaging	voc::c1
+documentation	voc::c1
+driving	voc::a2 voc::c1
+empower	voc::c1
+engaging	voc::c1
+festive	voc::c1
+flying	voc::a2
+folding	voc::b2
+fundraising	voc::c1
+gaming	voc::b2
+governance	voc::c1
+handling	voc::c1
+included	voc::a2
+infamous	voc::c1
+integrated	voc::c1
+intended	voc::b2
+judgement	voc::b2
+lesser	voc::c1
+listing	voc::c1
+located	voc::b1
+making	voc::b2
+marker	voc::b2
+matching	voc::b2
+meditation	voc::c1
+mixed	voc::b2
+mobility	voc::c1
+nursing	voc::b2
+opposed	voc::b2
+overly	voc::c1
+passing	voc::c1
+pointed	voc::b2
+processing	voc::c1
+pronounced	voc::c1
+protester	voc::b2
+publishing	voc::b2
+racing	voc::b1
+ranking	voc::c1
+relatively	voc::b2
+reporting	voc::b2
+screening	voc::b2
+seeker	voc::b2
+settler	voc::b2
+sexuality	voc::c1
+shaped	voc::b2
+shareholder	voc::c1
+situated	voc::c1
+specialized	voc::c1
+sporting	voc::b2
+streaming	voc::c1
+testing	voc::b2
+trading	voc::b2
+traveller	voc::a2
+unable	voc::b1
+voting	voc::b2
+warming	voc::b2
+
+== EVP 词表 | 短语/多词 (17) ==
+all right	voc::a2
+all-time	voc::c1
+because of	voc::a1
+decision-making	voc::c1
+e-commerce	voc::c1
+follow-up	voc::c1
+have to	voc::a1
+instead of	voc::a2
+large-scale	voc::c1
+line-up	voc::c1
+long-standing	voc::c1
+next to	voc::a1
+no one	voc::a1
+non-profit	voc::c1
+set-up	voc::c1
+start-up	voc::c1
+used to	voc::a2 voc::b1
+
+== EVP 词表 | 纯单词(未进当前词表) (67) ==
+ah	voc::a2
+ai	voc::b1
+algorithm	voc::c1
+analytics	voc::c1
+architectural	voc::c1
+arms	voc::b2
+artwork	voc::b2
+backdrop	voc::c1
+battlefield	voc::c1
+benchmark	voc::c1
+bent	voc::b2
+councillor	voc::c1
+critique	voc::c1
+cryptocurrency	voc::c1
+demon	voc::c1
+drone	voc::c1
+duo	voc::c1
+encompass	voc::c1
+firearm	voc::c1
+footage	voc::c1
+fulfill	voc::b2
+generic	voc::c1
+genocide	voc::c1
+gig	voc::c1
+healthcare	voc::b2
+hub	voc::c1
+imagery	voc::c1
+info	voc::b2
+interface	voc::c1
+invoke	voc::c1
+irrelevant	voc::c1
+legislature	voc::c1
+marketplace	voc::c1
+mathematics	voc::a2
+memoir	voc::c1
+mitigate	voc::c1
+mob	voc::c1
+motorcycle	voc::a2
+niche	voc::c1
+offshore	voc::c1
+ought	voc::b1
+pandemic	voc::b2
+pastor	voc::c1
+pathway	voc::c1
+pipeline	voc::c1
+prioritize	voc::c1
+proceeds	voc::c1
+punk	voc::b2
+recount	voc::c1
+scam	voc::c1
+sequel	voc::c1
+spoken	voc::b1
+spokeswoman	voc::b2
+tactical	voc::c1
+tattoo	voc::b2
+teens	voc::b2
+timeline	voc::b2
+tonne	voc::b2
+trans	voc::c1
+tribunal	voc::c1
+tsunami	voc::b2
+vegan	voc::c1
+vibrant	voc::c1
+villain	voc::b2
+viral	voc::c1
+whilst	voc::b2
+wildfire	voc::c1
+
+== 官方/四六级 | 屈折/派生形式 (2) ==
+civilisation	voc::sen
+defence	voc::sen
+
+== 官方/四六级 | 纯单词(未进当前词表) (45) ==
+analogue	voc::cet6
+analyse	voc::sen
+apologise	voc::sen
+appal	voc::cet6
+behaviour	voc::sen
+centimetre	voc::sen
+centre	voc::jun voc::sen
+cigaret	voc::cet4
+colour	voc::jun voc::pri voc::sen
+criticise	voc::sen
+despatch	voc::cet4
+dialogue	voc::jun voc::sen
+enquire	voc::cet4
+enrol	voc::cet4
+favour	voc::sen
+favourite	voc::pri voc::sen
+fibre	voc::sen
+flavour	voc::sen
+gaol	voc::cet4
+gramme	voc::sen
+grey	voc::jun voc::sen
+hest	voc::jun
+honour	voc::sen
+humour	voc::jun
+instal	voc::cet4
+jetlag	voc::cet4
+kilometre	voc::jun voc::sen
+labour	voc::sen
+maths	voc::jun voc::pri voc::sen
+metre	voc::jun voc::sen
+millimetre	voc::sen
+motorway	voc::cet4
+naivety	voc::cet4
+neighbour	voc::sen
+neighbourhood	voc::sen
+organise	voc::jun
+pe	voc::jun voc::pri voc::sen
+plough	voc::cet4
+practise	voc::cet4
+programme	voc::jun voc::sen
+realise	voc::jun voc::sen
+recognise	voc::jun voc::sen
+theatre	voc::jun voc::sen
+tyre	voc::cet4
+yoghurt	voc::cet4 voc::sen
+

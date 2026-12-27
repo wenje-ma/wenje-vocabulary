@@ -1,0 +1,230 @@
+待删合计 207 | 有复习记录 0
+
+== 英式旧形(美式在基线) (45) ==
+1798191481371	analogue	[新]	voc::cet6
+1798191480258	analyse	[新]	voc::sen
+1798338253626	apologise	[新]	voc::sen
+1798338253630	appal	[新]	voc::cet6
+1798334954390	behaviour	[新]	voc::sen
+1798191482034	centimetre	[新]	voc::sen
+1798191481915	centre	[新]	voc::jun voc::sen
+1798191481861	cigaret	[新]	voc::cet4
+1798338254160	civilisation	[新]	voc::sen
+1798334954773	colour	[新]	voc::jun voc::pri voc::sen
+1798338254613	criticise	[新]	voc::sen
+1798191481504	defence	[新]	voc::sen
+1798191481891	despatch	[新]	voc::cet4
+1798334953608	dialogue	[新]	voc::jun voc::sen
+1798338255118	enquire	[新]	voc::cet4
+1798338255121	enrol	[新]	voc::cet4
+1798191481746	favour	[新]	voc::sen
+1798334954692	favourite	[新]	voc::pri voc::sen
+1798191481641	fibre	[新]	voc::sen
+1798191481981	flavour	[新]	voc::sen
+1798191481852	gaol	[新]	voc::cet4
+1798191482096	gramme	[新]	voc::sen
+1798191481873	grey	[新]	voc::jun voc::sen
+1798191481822	honour	[新]	voc::sen
+1798191481966	humour	[新]	voc::jun
+1798338255860	instal	[新]	voc::cet4
+1798334954876	kilometre	[新]	voc::jun voc::sen
+1798191481017	labour	[新]	voc::sen
+1798191481888	maths	[新]	voc::jun voc::pri voc::sen
+1798191481954	metre	[新]	voc::jun voc::sen
+1798191482052	millimetre	[新]	voc::sen
+1798191481795	motorway	[新]	voc::cet4
+1798338256321	naivety	[新]	voc::cet4
+1798191481946	neighbour	[新]	voc::sen
+1798191481650	neighbourhood	[新]	voc::sen
+1798334954834	organise	[新]	voc::jun
+1798191481764	plough	[新]	voc::cet4
+1798191481606	practise	[新]	voc::cet4
+1798334954763	programme	[新]	voc::jun voc::sen
+1798334954805	realise	[新]	voc::jun voc::sen
+1798334954816	recognise	[新]	voc::jun voc::sen
+1798191481936	theatre	[新]	voc::jun voc::sen
+1798342394178	traveller	[新]	voc::a2
+1798191481991	tyre	[新]	voc::cet4
+1798334954749	yoghurt	[新]	voc::cet4 voc::sen
+
+== 边际词 (2) ==
+1798338255590	hest	[新]	voc::jun
+1798338256596	pe	[新]	voc::jun voc::pri voc::sen
+
+== 官方标签其他 (1) ==
+1798338255954	jetlag	[新]	voc::cet4
+
+== EVP 遗留(牛津独占) (152) ==
+1798342393312	accused	[新]	voc::c1
+1798342393315	activation	[新]	voc::c1
+1798342393332	ah	[新]	voc::a2
+1798342393334	ai	[新]	voc::b1
+1798342393338	algorithm	[新]	voc::c1
+1798342393341	all right	[新]	voc::a2
+1798342393344	all-time	[新]	voc::c1
+1798342393352	analytics	[新]	voc::c1
+1798342393364	architectural	[新]	voc::c1
+1798342393366	arguably	[新]	voc::c1
+1798342393370	arms	[新]	voc::b2
+1798342393372	artwork	[新]	voc::b2
+1798342393374	associated	[新]	voc::b2
+1798342393378	backdrop	[新]	voc::c1
+1798342393383	based	[新]	voc::a2
+1798342393386	battlefield	[新]	voc::c1
+1798342393388	because of	[新]	voc::a1
+1798342393390	benchmark	[新]	voc::c1
+1798342393392	bent	[新]	voc::b2
+1798342393405	breathing	[新]	voc::b1
+1798342393414	broadcaster	[新]	voc::b2
+1798342393441	colored	[新]	voc::b1
+1798342393448	commissioner	[新]	voc::c1
+1798342393456	connected	[新]	voc::a2
+1798342393458	connectivity	[新]	voc::c1
+1798342393468	contender	[新]	voc::c1
+1798342393480	councillor	[新]	voc::c1
+1798342393486	covered	[新]	voc::b1
+1798342393492	critique	[新]	voc::c1
+1798342393494	cryptocurrency	[新]	voc::c1
+1798342393498	curved	[新]	voc::b2
+1798342393500	damaging	[新]	voc::c1
+1798342393506	decision-making	[新]	voc::c1
+1798342393517	demon	[新]	voc::c1
+1798342393552	documentation	[新]	voc::c1
+1798342393557	driving	[新]	voc::a2 voc::c1
+1798342393560	drone	[新]	voc::c1
+1798342393563	duo	[新]	voc::c1
+1798342393566	e-commerce	[新]	voc::c1
+1798342393584	empower	[新]	voc::c1
+1798342393586	encompass	[新]	voc::c1
+1798342393590	engaging	[新]	voc::c1
+1798342393613	festive	[新]	voc::c1
+1798342393618	firearm	[新]	voc::c1
+1798342393629	flying	[新]	voc::a2
+1798342393632	folding	[新]	voc::b2
+1798342393634	follow-up	[新]	voc::c1
+1798342393637	footage	[新]	voc::c1
+1798342393651	fulfill	[新]	voc::b2
+1798342393658	fundraising	[新]	voc::c1
+1798342393663	gaming	[新]	voc::b2
+1798342393665	generic	[新]	voc::c1
+1798342393667	genocide	[新]	voc::c1
+1798342393671	gig	[新]	voc::c1
+1798342393679	governance	[新]	voc::c1
+1798342393686	handling	[新]	voc::c1
+1798342393689	have to	[新]	voc::a1
+1798342393692	healthcare	[新]	voc::b2
+1798342393709	hub	[新]	voc::c1
+1798342393713	imagery	[新]	voc::c1
+1798342393723	included	[新]	voc::a2
+1798342393731	infamous	[新]	voc::c1
+1798342393733	info	[新]	voc::b2
+1798342393747	instead of	[新]	voc::a2
+1798342393760	integrated	[新]	voc::c1
+1798342393762	intended	[新]	voc::b2
+1798342393764	interface	[新]	voc::c1
+1798342393768	invoke	[新]	voc::c1
+1798342393770	irrelevant	[新]	voc::c1
+1798342393774	judgement	[新]	voc::b2
+1798342393778	large-scale	[新]	voc::c1
+1798342393782	legislature	[新]	voc::c1
+1798342393784	lesser	[新]	voc::c1
+1798342393797	line-up	[新]	voc::c1
+1798342393798	listing	[新]	voc::c1
+1798342393801	located	[新]	voc::b1
+1798342393803	long-standing	[新]	voc::c1
+1798342393813	making	[新]	voc::b2
+1798342393816	marker	[新]	voc::b2
+1798342393819	marketplace	[新]	voc::c1
+1798342393823	matching	[新]	voc::b2
+1798342393824	mathematics	[新]	voc::a2
+1798342393827	meditation	[新]	voc::c1
+1798342393831	memoir	[新]	voc::c1
+1798342393837	mitigate	[新]	voc::c1
+1798342393839	mixed	[新]	voc::b2
+1798342393842	mob	[新]	voc::c1
+1798342393844	mobility	[新]	voc::c1
+1798342393850	motorcycle	[新]	voc::a2
+1798342393868	next to	[新]	voc::a1
+1798342393870	niche	[新]	voc::c1
+1798342393872	no one	[新]	voc::a1
+1798342393874	non-profit	[新]	voc::c1
+1798342393879	nursing	[新]	voc::b2
+1798342393882	offshore	[新]	voc::c1
+1798342393890	opposed	[新]	voc::b2
+1798342393901	ought	[新]	voc::b1
+1798342393904	overly	[新]	voc::c1
+1798342393910	pandemic	[新]	voc::b2
+1798342393916	passing	[新]	voc::c1
+1798342393918	pastor	[新]	voc::c1
+1798342393920	pathway	[新]	voc::c1
+1798342393926	pipeline	[新]	voc::c1
+1798342393931	pointed	[新]	voc::b2
+1798342393943	prioritize	[新]	voc::c1
+1798342393946	proceeds	[新]	voc::c1
+1798342393948	processing	[新]	voc::c1
+1798342393961	pronounced	[新]	voc::c1
+1798342393966	protester	[新]	voc::b2
+1798342393968	publishing	[新]	voc::b2
+1798342393970	punk	[新]	voc::b2
+1798342393981	racing	[新]	voc::b1
+1798342393983	ranking	[新]	voc::c1
+1798342394000	recount	[新]	voc::c1
+1798342394007	relatively	[新]	voc::b2
+1798342394025	reporting	[新]	voc::b2
+1798342394033	scam	[新]	voc::c1
+1798342394042	screening	[新]	voc::b2
+1798342394046	seeker	[新]	voc::b2
+1798342394048	sequel	[新]	voc::c1
+1798342394054	set-up	[新]	voc::c1
+1798342394056	settler	[新]	voc::b2
+1798342394061	sexuality	[新]	voc::c1
+1798342394064	shaped	[新]	voc::b2
+1798342394067	shareholder	[新]	voc::c1
+1798342394090	situated	[新]	voc::c1
+1798342394101	specialized	[新]	voc::c1
+1798342394103	spoken	[新]	voc::b1
+1798342394105	spokeswoman	[新]	voc::b2
+1798342394107	sporting	[新]	voc::b2
+1798342394109	start-up	[新]	voc::c1
+1798342394111	streaming	[新]	voc::c1
+1798342394142	tactical	[新]	voc::c1
+1798342394145	tattoo	[新]	voc::b2
+1798342394149	teens	[新]	voc::b2
+1798342394153	testing	[新]	voc::b2
+1798342394165	timeline	[新]	voc::b2
+1798342394167	tonne	[新]	voc::b2
+1798342394174	trading	[新]	voc::b2
+1798342394176	trans	[新]	voc::c1
+1798342394180	tribunal	[新]	voc::c1
+1798342394193	tsunami	[新]	voc::b2
+1798342394199	unable	[新]	voc::b1
+1798342394237	used to	[新]	voc::a2 voc::b1
+1798342394242	vegan	[新]	voc::c1
+1798342394244	vibrant	[新]	voc::c1
+1798342394248	villain	[新]	voc::b2
+1798342394251	viral	[新]	voc::c1
+1798342394253	voting	[新]	voc::b2
+1798342394256	warming	[新]	voc::b2
+1798342394262	whilst	[新]	voc::b2
+1798342394267	wildfire	[新]	voc::c1
+
+== 近形源(留连字符目标) (0) ==
+
+== 内部重复待删冗余副本 (7) ==
+1798191469934	makeup	dup-of	voc::cet4
+1798334954939	ice cream	dup-of	voc::a1 voc::cet4 voc::jun voc::pri
+1798338257994	x ray	dup-of	voc::cet4
+1798342393907	o’clock	dup-of	voc::a1
+1798338256447	old fashioned	dup-of	voc::cet4
+1798338257358	so called	dup-of	voc::cet4
+1798338257953	well being	dup-of	voc::cet4
+
+== 内部重复保留(含 AM/a.m.) ==
+['makeup', 'make-up']
+['ice-cream', 'ice cream']
+['x-ray', 'x ray']
+['AM', 'a.m.']
+["o'clock", 'o’clock']
+['old fashioned', 'old-fashioned']
+['so called', 'so-called']
+['well being', 'well-being']
